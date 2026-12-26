@@ -1,0 +1,166 @@
+{
+  "boardDate": "2026-12-13",
+  "updatedAt": "2026-12-13T16:00:37-05:00",
+  "games": {
+    "401906062": {
+      "homeScore": 60,
+      "awayScore": 87,
+      "final": true
+    },
+    "401911513": {
+      "homeScore": 74,
+      "awayScore": 45,
+      "final": true
+    },
+    "401911762": {
+      "homeScore": 67,
+      "awayScore": 64,
+      "final": true
+    },
+    "401912513": {
+      "homeScore": 76,
+      "awayScore": 58,
+      "final": true
+    },
+    "401912974": {
+      "homeScore": 49,
+      "awayScore": 94,
+      "final": true
+    },
+    "401913013": {
+      "homeScore": 76,
+      "awayScore": 45,
+      "final": true
+    },
+    "401913032": {
+      "homeScore": 73,
+      "awayScore": 55,
+      "final": true
+    },
+    "401913712": {
+      "homeScore": 86,
+      "awayScore": 32,
+      "final": true
+    },
+    "401913762": {
+      "homeScore": 49,
+      "awayScore": 82,
+      "final": true
+    },
+    "401913771": {
+      "homeScore": 62,
+      "awayScore": 39,
+      "final": true
+    },
+    "401913782": {
+      "homeScore": 64,
+      "awayScore": 65,
+      "final": true
+    },
+    "401913795": {
+      "homeScore": 54,
+      "awayScore": 47,
+      "final": true
+    },
+    "401915330": {
+      "homeScore": 79,
+      "awayScore": 68,
+      "final": true
+    },
+    "401915600": {
+      "homeScore": 113,
+      "awayScore": 63,
+      "final": true
+    },
+    "401915645": {
+      "homeScore": 71,
+      "awayScore": 60,
+      "final": true
+    },
+    "401915772": {
+      "homeScore": 66,
+      "awayScore": 48,
+      "final": true
+    },
+    "401916170": {
+      "homeScore": 105,
+      "awayScore": 30,
+      "final": true
+    },
+    "401917937": {
+      "homeScore": 81,
+      "awayScore": 58,
+      "final": true
+    },
+    "401918259": {
+      "homeScore": 61,
+      "awayScore": 77,
+      "final": true
+    },
+    "401918681": {
+      "homeScore": 100,
+      "awayScore": 52,
+      "final": true
+    },
+    "401918732": {
+      "homeScore": 61,
+      "awayScore": 71,
+      "final": true
+    },
+    "401918777": {
+      "homeScore": 74,
+      "awayScore": 70,
+      "final": true
+    },
+    "401918930": {
+      "homeScore": 71,
+      "awayScore": 54,
+      "final": true
+    },
+    "401919918": {
+      "homeScore": 29,
+      "awayScore": 81,
+      "final": true
+    },
+    "401920021": {
+      "homeScore": 74,
+      "awayScore": 68,
+      "final": true
+    },
+    "401921075": {
+      "homeScore": 106,
+      "awayScore": 63,
+      "final": true
+    },
+    "401921429": {
+      "homeScore": 77,
+      "awayScore": 46,
+      "final": true
+    },
+    "401921457": {
+      "homeScore": 86,
+      "awayScore": 45,
+      "final": true
+    },
+    "401923186": {
+      "homeScore": 103,
+      "awayScore": 58,
+      "final": true
+    },
+    "401926004": {
+      "homeScore": 59,
+      "awayScore": 47,
+      "final": true
+    },
+    "401926098": {
+      "homeScore": 63,
+      "awayScore": 67,
+      "final": true
+    },
+    "401927962": {
+      "homeScore": 48,
+      "awayScore": 65,
+      "final": true
+    }
+  }
+}
