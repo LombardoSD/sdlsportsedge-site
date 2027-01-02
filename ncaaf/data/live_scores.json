@@ -1,0 +1,11 @@
+{
+  "week": 15,
+  "updatedAt": "2026-12-12T19:20:17-05:00",
+  "games": {
+    "401862844": {
+      "homeScore": 27,
+      "awayScore": 24,
+      "final": true
+    }
+  }
+}
